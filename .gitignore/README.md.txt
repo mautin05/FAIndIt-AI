@@ -20,10 +20,16 @@ backend/target/
 # Environment
 .env
 
-# Database
-*.mv.db
-*.trace.db
-
 # OS
 .DS_Store
 Thumbs.db
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Database
+backend/data/
+*.mv.db
+*.trace.db
+
